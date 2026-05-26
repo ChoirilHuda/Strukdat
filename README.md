@@ -1,0 +1,2 @@
+# Strukdat
+MATERI STRUKTUR DATA
